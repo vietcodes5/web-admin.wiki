@@ -1,0 +1,1 @@
+Chọn mục "NỘI QUY" ở bên sidebar để đọc quy tắc làm việc nhé.
